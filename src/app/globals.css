@@ -1,0 +1,22 @@
+@layer base {
+  :root {
+    --brand-primary: 226 1 49; /* #e20131 */
+    --brand-secondary: 246 184 0; /* #f6b800 */
+    --brand-blue: 0 43 91; /* #002B5B */
+
+  }
+  #timeline {
+  scroll-margin-top: 6rem; 
+}
+#about-us{
+  scroll-margin-top: 6rem;
+}
+#gallery{
+  scroll-margin-top: 5rem;
+}
+#sponsor{
+  scroll-margin-top: 5rem;
+}
+}
+
+@import 'tailwindcss';
